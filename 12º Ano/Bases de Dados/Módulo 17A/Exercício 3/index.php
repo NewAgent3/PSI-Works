@@ -1,5 +1,5 @@
 <?php
-    if(isset($_GET['nome']) and isset($_GET['nome'])) {
+    if(isset($_GET['nome']) and $_GET['nome'] != "" and isset($_GET['nome']) and $_GET['email'] != "") {
         $nome = $_GET['nome'];
         $email = $_GET['email'];
         header('Location: form.php?nome='.$nome.'&email='.$email);
